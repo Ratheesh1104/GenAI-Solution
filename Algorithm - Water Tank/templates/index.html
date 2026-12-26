@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trapping Rain Water</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>💧 Trapping Rain Water</h1>
+        <input type="text" id="input" placeholder="0,2,4,5,6,7">
+        <p>Enter block heights separated by commas</p>
+        <button onclick="solve()">Compute Water</button>
+        <h2 id="result"></h2>
+        <div id="chart"></div>
+    </div>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
