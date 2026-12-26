@@ -44,10 +44,10 @@ Left: without residual block. Right: with residual block.
 
 | | Without residual | With residual |
 |---|---|---|
-| Training loss | ![](./result_without_residual\loss.png) | ![](./result_with_residual\loss.png) |
-| Training accuracy | ![](./result_without_residual\accuracy.png) | ![](./result_with_residual\accuracy.png) |
-| Confusion matrix | ![](./result_without_residual\confusion_metrics.png) | ![](./result_with_residual\confusion_metrics.png) |
-| Misclassified | ![](./result_without_residual\miss_classification.png) | ![](./result_with_residual\misclassification.png) |
+| Training loss | ![](./result_without_residual/loss.png) | ![](./result_with_residual/loss.png) |
+| Training accuracy | ![](./result_without_residual/accuracy.png) | ![](./result_with_residual/accuracy.png) |
+| Confusion matrix | ![](./result_without_residual/confusion_metrics.png) | ![](./result_with_residual/confusion_metrics.png) |
+| Misclassified | ![](./result_without_residual/miss_classification.png) | ![](./result_with_residual/misclassification.png) |
 
 ## ONNX export
 The trained model is exported to `model.onnx` (FP32) and run with ONNX Runtime.
