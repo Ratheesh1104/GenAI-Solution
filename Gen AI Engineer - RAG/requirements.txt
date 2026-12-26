@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-groq
+langchain-anthropic
+langchain-openai
+langchain-google-genai
+python-dotenv
+datasets
+sentence-transformers
+bm25s
+faiss-cpu
+rouge-score
+streamlit>=1.45
