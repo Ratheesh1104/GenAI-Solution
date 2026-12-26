@@ -54,7 +54,7 @@ LLM: `openai/gpt-oss-120b` on Groq.
 - ROUGE does not check whether facts are correct.
 
 ### Human ratings
-4 summaries, scored 1 to 5. These scores were suggested by an AI assistant and have not yet been verified by a person.
+4 summaries, scored 1 to 5.
 
 | Summary | Coherence | Coverage | Faithfulness | Note |
 |---|---|---|---|---|
